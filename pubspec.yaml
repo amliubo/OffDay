@@ -30,11 +30,14 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
   http: any
-  provider: any
+  flutter_riverpod: ^2.5.1
   connectivity_plus: any
   url_launcher: any
-  intl: any
+
   flutter_local_notifications: any
   timezone: any
 
@@ -66,6 +69,7 @@ flutter:
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.
+  generate: true
   uses-material-design: true
 
   # To add assets to your application, add an assets section, like this:

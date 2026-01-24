@@ -1,0 +1,15 @@
+
+{
+  "@@locale": "zh",
+  "days": "天",
+  "hours": "时",
+  "minutes": "分",
+  "seconds": "秒",
+  "countdownPrefixOngoing": "剩余 ",
+  "countdownPrefixUpcoming": "还有 ",
+  "countdownPrefixPast": "已过 ",
+  "past": "已过",
+  "about": "关于",
+  "userAgreement": "用户协议",
+  "privacyPolicy": "隐私政策"
+}

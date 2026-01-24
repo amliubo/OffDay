@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.offday"
+    namespace = "com.liubodev.offday"
     compileSdk = flutter.compileSdkVersion
 
     compileOptions {
@@ -20,7 +20,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.offday"
+        applicationId = "com.liubodev.offday"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

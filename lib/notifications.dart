@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
 final FlutterLocalNotificationsPlugin flutterLocalNotificationsPlugin =
@@ -19,7 +20,7 @@ Future<void> initNotifications() async {
     settings,
     onDidReceiveNotificationResponse: (details) {
       // 点击通知回调
-      print('用户点击通知: ${details.payload}');
+      debugPrint('用户点击通知: ${details.payload}');
     },
   );
 }

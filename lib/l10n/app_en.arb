@@ -1,0 +1,15 @@
+
+{
+  "@@locale": "en",
+  "days": "Days",
+  "hours": "Hours",
+  "minutes": "Minutes",
+  "seconds": "Seconds",
+  "countdownPrefixOngoing": "Remaining ",
+  "countdownPrefixUpcoming": "Until ",
+  "countdownPrefixPast": "Passed ",
+  "past": "Past",
+  "about": "About",
+  "userAgreement": "User Agreement",
+  "privacyPolicy": "Privacy Policy"
+}

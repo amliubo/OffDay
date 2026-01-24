@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Offday</string>
+	<string>节日誌</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -45,11 +45,10 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
-	<key>NSBonjourServices</key>
+	<key>LSApplicationQueriesSchemes</key>
 	<array>
-		<string>_dartobservatory._tcp</string>
+		<string>https</string>
+		<string>http</string>
 	</array>
-	<key>NSLocalNetworkUsageDescription</key>
-	<string>用于检测本地网络连接。</string>
 </dict>
 </plist>

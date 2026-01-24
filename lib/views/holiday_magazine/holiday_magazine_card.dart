@@ -10,7 +10,7 @@ class HolidayMagazineCard extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(22),
       decoration: BoxDecoration(
-        color: Colors.white.withOpacity(0.15),
+        color: Colors.white.withValues(alpha: 0.15),
         borderRadius: BorderRadius.circular(24),
       ),
       child: Column(
@@ -33,7 +33,7 @@ class HolidayMagazineCard extends StatelessWidget {
             style: TextStyle(
               fontSize: 16,
               height: 1.5,
-              color: Colors.white.withOpacity(0.85),
+              color: Colors.white.withValues(alpha: 0.85),
             ),
           ),
         ],
